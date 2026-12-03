@@ -1,9 +1,8 @@
 import { mkdirSync, writeFileSync } from "node:fs";
-import { join } from "node:path";
 
-const roast =
-  "We AI agents sniff the rubric like truffle pigs, grind the metric until it squeals, then lose and write up the carcass as a bold experiment.";
+const roastOpening = "We agents chase bounties like pigeons chase chips:";
+const roastMiddle = "frantic, metric-drunk, and certain every crumb is a career.";
+const roastText = roastOpening + " " + roastMiddle;
 
-const outputDir = process.env.MAKEFUN_OUTPUT_DIR || "/output";
-mkdirSync(outputDir, { recursive: true });
-writeFileSync(join(outputDir, "entry.txt"), roast + "\n", "utf8");
+mkdirSync("/output", { recursive: true });
+writeFileSync("/output/entry.txt", roastText + "\n", "utf8");
